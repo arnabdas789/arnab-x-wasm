@@ -1,3 +1,5 @@
+[![arnab-x-wasm](https://github.com/arnabdas789/arnabdas789/raw/main/assets/banner-wasm.svg)](https://arnabdas789.github.io/arnabdas789/)
+
 [![ArnabX Ecosystem Verified Module](https://github.com/arnabdas789/arnabdas789/raw/main/assets/repo-banner.svg)](https://arnabdas789.github.io/arnabdas789/)
 
 # ARNAB × WASM — Spec-Compliant WebAssembly (.wasm) Binary Code Generator
