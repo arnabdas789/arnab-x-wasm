@@ -1,8 +1,12 @@
 {
   "name": "arnab-x-wasm",
   "version": "1.0.0",
-  "description": "ARNAB × WASM — Spec-Compliant WebAssembly (.wasm) Binary Emitter, LEB128 Encoder & Native V8 Execution Engine",
+  "description": "ARNAB \u00d7 WASM \u2014 Spec-Compliant WebAssembly (.wasm) Binary Emitter, LEB128 Encoder & Native V8 Execution Engine",
   "type": "module",
-  "scripts": { "test": "node --test tests/*.test.mjs" },
-  "engines": { "node": ">=22" }
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && node tests/test_memory_guard.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
 }
